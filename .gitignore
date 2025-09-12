@@ -9,9 +9,9 @@ target/
 .metadata/
 bin/
 
-# IntelliJ/VS Code (opcional)
-.idea/
+# VS Code / IntelliJ (opcional)
 .vscode/
+.idea/
 
 # SO / temporários
 .DS_Store
@@ -19,6 +19,6 @@ Thumbs.db
 *.log
 *.tmp
 
-# Seus arquivos a ignorar
+# Ignorar seus arquivos
 LostPUC*
 LostPuc*
