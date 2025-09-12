@@ -1,4 +1,24 @@
-/bin/
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
 
+# Eclipse/IDE
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+
+# IntelliJ/VS Code (opcional)
+.idea/
+.vscode/
+
+# SO / temporários
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Seus arquivos a ignorar
 LostPUC*
 LostPuc*
